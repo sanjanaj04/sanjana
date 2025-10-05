@@ -1,0 +1,157 @@
+body{
+    background-image: url("pic/bg\ \(3\).jpg");
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-size: cover;
+    background-position: bottom;
+}
+
+.top{
+display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+
+}
+
+.topi{
+    font-size: 25px;
+   font-weight: bold;
+    padding-top:60px ;
+    color:black;
+    margin-top:20px;
+    
+
+}
+.topi:hover{
+    color:rgba(223, 116, 168, 0.99); 
+}
+
+h1{
+    color:rgba(251, 4, 123, 0.99);
+    padding-left:35px;
+    padding-top:20px;
+    font-size:60px;
+    display: flex;
+    font-weight: bolder;
+}
+
+.search{
+    height:27px;
+    width:200px;
+    margin-top: 90px;
+    border-width: 3px;
+    border-color: rgba(251, 4, 123, 0.99);
+    border-radius: 7px;
+}
+
+.mid{
+  margin-left:50px;
+  margin-top:50px;
+
+}
+
+.t{
+    font-size:50px;
+  
+     margin-top:0;
+    margin-bottom:0;
+}
+
+
+
+.b{
+    font-size:50px;
+    
+    margin-top:0;
+    margin-bottom:0;
+}
+
+
+.m{
+    font-size:60px;
+    color:rgba(250, 6, 124, 0.99);
+    margin-top:0;
+    margin-bottom:0;
+    font-weight: bold;
+}
+
+.login{
+    width:350px;
+    height:450px;
+    background-color:rgba(250, 6, 124, 0.99); 
+    float: right;
+    border-radius: 20px;
+    margin-right: 110px;
+    margin-top: 0px;
+}
+
+.box{
+    text-align: center;
+    letter-spacing: 1px;
+    font-weight: bold;
+    color: aliceblue;
+    margin-left:25px;
+    margin-top:0px;
+    margin-bottom: 20px;
+    font-family: cursive;
+}
+
+.form{
+    margin-left:30px;
+    margin-top: 0px;
+}
+
+.fi{
+    font-size: 20px;
+    margin: 10px 0;
+    border-radius: 10px;
+    height: 30px;
+     font-family: cursive;
+}
+
+.fl{
+ font-size: 20px;   
+ color: azure;
+  font-family: cursive;
+ 
+}
+
+.submit{
+   width:100px;
+   height:35px;
+   border-radius: 10px;
+   font-size: 20px;
+   margin-top: 20px;
+   margin-left:90px;
+}
+.submit:hover{
+    background-color: black;
+    color: aliceblue;
+}
+
+.quote{
+    font-size: 20px;
+    margin:30px 50px;
+    font-family: cursive;
+}
+
+.start{
+    width:150px;
+    height:40px;
+    background-color:rgba(250, 6, 124, 0.99) ;
+    font-size: 20px;
+    border: solid 2px;
+    border-color: black;
+    color:aliceblue;
+    margin:20px 50px;
+    border-radius: 4px;
+    font-family: cursive;
+}
+
+.start:hover{
+    background-color: black;
+    color: aliceblue;
+  
+}
+
+
